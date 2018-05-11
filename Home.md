@@ -1,0 +1,1 @@
+I strongly believe that Costa Rica should pursue an open data project for MT purposes. Having more first-hand translations in the combination of ES-CR>EN would be a great asset for translators and researchers.
